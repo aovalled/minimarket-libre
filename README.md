@@ -99,4 +99,4 @@ Si algo no te funciona o se te ocurre una mejora, escríbeme por Instagram a [**
 
 ## Licencia
 
-[MIT](LICENSE): puedes usarlo, cambiarlo y compartirlo gratis. La licencia no te obliga, pero te lo pido como favor: no lo vendas, regálalo. La letra Inter Tight tiene su [propia licencia libre](apps/web/public/inter-tight-OFL.txt).
+[MIT](LICENSE): puedes usarlo, cambiarlo y compartirlo gratis. La licencia no te obliga, pero te lo pido como favor: no lo vendas, regálalo. El nombre y los logos de Nevermore Company y Nevermore Studios no son parte de la licencia: siguen siendo de sus dueños. La letra Inter Tight tiene su [propia licencia libre](apps/web/public/inter-tight-OFL.txt).
