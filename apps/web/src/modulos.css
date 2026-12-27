@@ -1,0 +1,11 @@
+.mod{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}.mod>.panel{margin:0}.mod .corto{width:104px}
+.elige{position:relative}.busca2{display:flex;gap:12px;align-items:end;flex-wrap:wrap}.busca2>.elige{flex:1;min-width:220px}
+.linea{display:grid;grid-template-columns:42px minmax(0,1fr) 104px 130px 44px;gap:12px;align-items:center;min-height:66px;border-top:1px solid var(--b)}
+.linea small{display:block;color:var(--fg2);font-size:14px}.linea .pil{justify-self:end}
+.quitar{width:44px;height:44px;border-radius:11px;background:#eef2f7;font-size:21px}.quitar:hover{background:var(--ok)}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.cifras b{display:block;font-size:26px;letter-spacing:-.03em}.cifras small{color:var(--fg2);font-size:14.5px}
+.apagado{color:var(--fg2)}
+@media(max-width:600px){.linea{grid-template-columns:42px minmax(0,1fr) 92px 44px;padding:8px 0}.linea .pil{grid-column:2/-1;grid-row:2;justify-self:start}.linea .der{grid-column:2/-1;grid-row:2;text-align:left}.cifras{grid-template-columns:1fr}}
+.masmenos button{width:48px;height:48px;border-radius:12px;background:#e6ebf2;font-size:22px}.masmenos button:disabled{opacity:.45}.masmenos b{min-width:30px;text-align:center;font-size:19px}.gramos{width:104px}.enorme2{font-size:26px;letter-spacing:-.03em}
+.linea.sincuenta{grid-template-columns:42px minmax(0,1fr) 104px 44px}.quienes{margin-top:8px;flex-wrap:wrap}
+@media(max-width:600px){.linea.sincuenta{grid-template-columns:42px minmax(0,1fr) 92px 44px}}

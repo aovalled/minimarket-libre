@@ -1,0 +1,8 @@
+.asl{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr) 46px;gap:10px;padding:10px 0;border-top:1px solid var(--b)}.asl .btn{padding:0;min-height:46px}
+.contab td{height:46px;white-space:nowrap}.contab td:first-child{white-space:normal;min-width:150px}.contab .total td{font-weight:600;border-top:2px solid var(--bosque)}.contab .sub td{background:#eef4fc;font-weight:600}
+.diario td.der{white-space:nowrap}.diario .hab{padding-left:24px}.diario .cabeza td{height:auto;padding:14px 0 6px}.diario tr:not(.cabeza) td{border:0;height:32px;padding-top:2px;padding-bottom:2px}
+.campo.mes{width:auto;min-width:190px}
+@media(max-width:600px){.asl{grid-template-columns:1fr 1fr 46px}.asl>:first-child{grid-column:1/-1}}
+a.link{display:inline-flex;align-items:center}
+.contab .ocho{font-size:14px}.contab .ocho td,.contab .ocho th{padding-left:5px;padding-right:5px}.contab .ocho td:first-child{padding-left:0;min-width:120px;position:sticky;left:0;background:#fff}.contab .ocho .sub td{background:#eef4fc}.contab .ocho td:last-child{padding-right:0}
+@media(max-width:600px){.contab td:first-child{min-width:96px}.contab .tw table{font-size:14px}.contab .tw td,.contab .tw th{padding-left:4px;padding-right:4px}.contab .tw td:first-child{padding-left:0}}

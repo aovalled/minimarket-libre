@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "minimarket-libre",
+  "main": "apps/api/src/worker.ts",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  // Dirección gratis https://<nombre>.<tu-cuenta>.workers.dev. Las vistas previas quedan apagadas: usarían la misma base de datos.
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "binding": "ASSETS", "directory": "apps/web/dist", "not_found_handling": "single-page-application", "run_worker_first": ["/", "/api/*", "/manifest.webmanifest"] },
+  // Sin identificadores a propósito: Cloudflare crea la base y el espacio de fotos en la cuenta de quien instala.
+  "d1_databases": [{ "binding": "DB", "database_name": "minimarket-libre", "migrations_dir": "migrations" }],
+  "kv_namespaces": [{ "binding": "FOTOS" }],
+  "durable_objects": { "bindings": [{ "name": "CANAL", "class_name": "Canal" }, { "name": "CLAVES", "class_name": "Claves" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Canal", "Claves"] }],
+  "send_metrics": false,
+  "observability": { "enabled": true }
+}

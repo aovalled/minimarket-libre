@@ -1,0 +1,47 @@
+{
+  "name": "minimarket-libre",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "imports": {
+    "#domain": "./packages/domain/src/index.ts",
+    "#contracts": "./packages/contracts/src/index.ts"
+  },
+  "scripts": {
+    "build": "node scripts/construir.mjs",
+    "dev": "npm run build && wrangler d1 migrations apply DB --local && node scripts/local.mjs",
+    "ejemplo": "wrangler d1 migrations apply DB --local && node scripts/ejemplo.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p apps/api && tsc --noEmit -p apps/web",
+    "deploy": "node scripts/publicar.mjs",
+    "instalar": "node scripts/instalar.mjs",
+    "enlace": "node scripts/enlace.mjs",
+    "respaldo": "node scripts/respaldo.mjs"
+  },
+  "cloudflare": {
+    "bindings": {
+      "CLAVE_INSTALACION": { "description": "**Inventa una clave larga** (12 letras o más) y anótala: la página te la pide una sola vez, al crear tu tienda. Evita que otra persona se adelante." },
+      "DB": { "description": "Base de datos de la tienda: productos, ventas y caja." },
+      "FOTOS": { "description": "Fotos de productos y facturas." }
+    }
+  },
+  "dependencies": {
+    "hono": "^4.10.0",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^4.1.0",
+    "zxing-wasm": "^3.1.9"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251001.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.0",
+    "wrangler": "^4.40.0"
+  }
+}
